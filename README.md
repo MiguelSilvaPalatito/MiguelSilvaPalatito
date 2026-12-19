@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Backend Junior`**
 
-Me chamo Miguel Silva, tenho 19 anos e sou natural de São Paulo. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Faculdade Impacta. Sou apaixonado por tecnologia e compartilho meu conhecimento através de grupo com amigos, onde ensino a criar projetos web, meu objetivo e se tornar um otimo proficional na area e ter o nome reconhecido algum dia e me esforço todos os dia para isso. Tenho conhecimentos em programação, lógica, orientação a objetos, manipulação de dados e desenvolvimento de aplicações. Busco constantemente aprimorar minhas habilidades técnicas por meio de projetos práticos e resolução de problemas.
+Me chamo Miguel Silva, tenho 19 anos e sou natural de São Paulo. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Faculdade Impacta. Sou apaixonado por tecnologia e compartilho meu conhecimento através de grupo com amigos, onde ajudo a criar projetos web, meu objetivo e se tornar um otimo proficional na area e ter o nome reconhecido algum dia e me esforço todos os dia para isso. Tenho conhecimentos em programação, lógica, orientação a objetos, manipulação de dados e desenvolvimento de aplicações. Busco constantemente aprimorar minhas habilidades técnicas por meio de projetos práticos e resolução de problemas.
 
 **Objetivos profissionais**
 
